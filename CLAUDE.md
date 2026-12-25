@@ -51,7 +51,7 @@ npx serve .
 
 **Key Files:**
 - `generate.js` - Main CLI script with all conversion logic
-- `sequences.json` - Manual database of 110 stratagem input sequences (format: `{ "Name": ["W", "A", "S", "D"] }`)
+- `sequences.json` - Manual database of 117 stratagem input sequences (format: `{ "Name": ["W", "A", "S", "D"] }`)
 - `aliases.json` - Display names and TTS pronunciations (format: `{ "Name": { "short": "Short Name", "speak": "tts text" } }`)
 - `viewer.html` - Standalone browser viewer with search/filter/grouping (no build step, self-contained)
 - `output/stratagems.json` - Generated JSON **array** with stratagem objects (sorted by `CATEGORY_ORDER` then name for deterministic diffs)
@@ -65,7 +65,7 @@ npx serve .
 
 **Category Inference Rules (in order):**
 1. **Dept Check:** If dept is 'Common' or 'Objectives', category matches dept
-2. **Offensive:** Names starting with `Orbital` or `Eagle`
+2. **Offensive:** Names starting with `Orbital`, `Eagle` or `Buzzard`
 3. **Defense:** Prefixes `A/` (Sentry), `E/` (Emplacement), `MD-` (Mines), `FX-` (Shield Relay), plus `Tesla Tower` and `Rocket Sentry`
 4. **Supply:** Everything else (weapons, backpacks, exosuits)
 

@@ -10,7 +10,7 @@
   "Hellbomb": ["S", "W", "A", "S", "W", "D", "S", "W"],
   "Upload Data": ["A", "D", "W", "W", "W"],
   "SE-45 Seismic Probe": ["W", "W", "A", "D", "S", "S"],
-  "Illumination Flare": ["D", "D", "D", "A", "A", "A"],
+  "Illumination Flare": ["D", "D", "A", "A"],
   "SEAF Artillery": ["D", "W", "W", "S"],
   "Dark Fluid Vessel": ["W", "A", "D", "S", "W", "W"],
   "Tectonic Drill": ["W", "S", "W", "S", "W", "S"],
@@ -123,5 +123,15 @@
 
   "Eagle Gas Strike": ["W", "D", "A", "D"],
 
-  "TD-110 Maelstrom": ["A", "S", "D", "S", "A", "S", "W", "A", "D"]
+  "TD-110 Maelstrom": ["A", "S", "D", "S", "A", "S", "W", "A", "D"],
+
+  "AMW-20 Apex": ["S", "A", "A", "W", "S", "A"],
+  "LAS-44 Nova": ["S", "A", "D", "S", "S"],
+
+  "BOM-30 Stone Burner": ["S", "D", "W", "S", "S"],
+  "DI-2 Shield Piercer": ["S", "W", "A", "D", "S", "W"],
+
+  "Buzzard Rearm": ["W", "A", "S", "D", "W", "W"],
+  "Buzzard Napalm Barrage": ["W", "A", "A", "D", "S", "S"],
+  "Buzzard Mini-Nuke Strike": ["W", "A", "S", "S", "W", "W"]
 }

@@ -177,7 +177,14 @@ const NAME_MAP = {
   'Lumberer Exosuit': 'EXO-51 Lumberer Exosuit',
   'Bullet Storm': 'MGX-42 Bullet Storm',
   'Cremator': 'B/FLAM-80 Cremator',
-  'Gas Mortar Sentry': 'A/GM-17 Gas Mortar Sentry'
+  'Gas Mortar Sentry': 'A/GM-17 Gas Mortar Sentry',
+
+  // Desert Legionnaires
+  'Shield Piercer': 'DI-2 Shield Piercer',
+  'Stone Burner': 'BOM-30 Stone Burner',
+
+  // Hangar (Buzzard)
+  'Buzzard Mini Nuke Strike': 'Buzzard Mini-Nuke Strike'
 };
 
 // Stratagems that share icons with others (name -> icon source name)
@@ -206,7 +213,8 @@ const COMMON_STRATAGEMS = [
   'Reinforce',
   'SOS Beacon',
   'Resupply',
-  'Eagle Rearm'
+  'Eagle Rearm',
+  'Buzzard Rearm'
 ];
 
 function toKebabCase(str) {
@@ -226,8 +234,8 @@ function inferCategory(name, dept) {
     return dept === 'Common' ? 'Common' : 'Objectives';
   }
 
-  // Offensive - Orbital and Eagle strikes
-  if (name.startsWith('Orbital ') || name.startsWith('Eagle ')) {
+  // Offensive - Orbital, Eagle and Buzzard strikes
+  if (name.startsWith('Orbital ') || name.startsWith('Eagle ') || name.startsWith('Buzzard ')) {
     return 'Offensive';
   }
 

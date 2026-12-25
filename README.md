@@ -2,7 +2,7 @@
 
 Generates PNG icons and a unified JSON file containing all HELLDIVERS 2 stratagems with their input sequences, display names, and text-to-speech pronunciations.
 
-**Currently includes 110 stratagems** from all warbonds and the base game.
+**Currently includes 117 stratagems** from all warbonds and the base game.
 
 ## Download
 
@@ -55,9 +55,9 @@ output/
 - `speak` *(optional)* - Text-to-speech friendly pronunciation for acronyms/numbers
 
 **Categories** (sorted in this order):
-- `Common` - Reinforce, Resupply, SOS Beacon, Eagle Rearm
+- `Common` - Reinforce, Resupply, SOS Beacon, Eagle Rearm, Buzzard Rearm
 - `Objectives` - Mission objectives (SEAF Artillery, Hellbomb, etc.)
-- `Offensive` - Orbital/Eagle strikes (red icons in-game)
+- `Offensive` - Orbital/Eagle/Buzzard strikes (red icons in-game)
 - `Supply` - Weapons, backpacks, guard dogs, exosuits (blue icons)
 - `Defense` - Sentries, mines, emplacements (green icons)
 
@@ -152,6 +152,7 @@ See `CLAUDE.md` for detailed technical documentation.
 ## Credits
 
 - SVG icons by [nvigneux](https://github.com/nvigneux/Helldivers-2-Stratagems-icons-svg) - used with permission ("Feel free to use them in your own projects!")
+- Shield Piercer, Stone Burner, Buzzard Napalm Barrage and Buzzard Mini-Nuke Strike icons traced by Dogo314 for [helldivers.wiki.gg](https://helldivers.wiki.gg), [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/), colors adjusted; Buzzard Rearm is adapted from the same artwork
 - Input sequences manually compiled
 
 ## License

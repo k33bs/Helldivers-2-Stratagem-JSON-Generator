@@ -300,5 +300,23 @@
   },
   "TD-110 Maelstrom": {
     "short": "Maelstrom"
+  },
+  "AMW-20 Apex": {
+    "short": "Apex"
+  },
+  "LAS-44 Nova": {
+    "short": "Nova"
+  },
+  "BOM-30 Stone Burner": {
+    "short": "Stone Burner"
+  },
+  "DI-2 Shield Piercer": {
+    "short": "Shield Piercer"
+  },
+  "Buzzard Napalm Barrage": {
+    "short": "Buzzard Napalm"
+  },
+  "Buzzard Mini-Nuke Strike": {
+    "short": "Mini-Nuke Strike"
   }
 }
